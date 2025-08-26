@@ -1,2 +1,3 @@
-commit test1
-revert test02
+commit test1revert test02
+
+typing test
