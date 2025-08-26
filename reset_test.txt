@@ -2,3 +2,5 @@ commit test1
 revert test02
 
 revert test03
+
+revert test04
