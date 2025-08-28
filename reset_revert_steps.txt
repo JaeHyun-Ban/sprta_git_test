@@ -1,0 +1,13 @@
+❯ git commit -m "테스트01"
+[gitTest cd98ed1] 테스트01
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+❯ echo "\nrevert test04" >> reset_test.txt
+❯ git add reset_test.txt
+❯ git commit -m "테스트02"
+[gitTest 591996f] 테스트02
+ 1 file changed, 2 insertions(+)
+❯ echo "\nrevert test05" >> reset_test.txt
+❯ git log --oneline
+❯ git reset --hard HEAD
+HEAD is now at 591996f 테스트02
+❯ git log --oneline
